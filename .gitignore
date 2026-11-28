@@ -1,0 +1,9 @@
+# Blender generated files
+*.blend
+*.blend1
+*.blend2
+*.blend@
+
+# Python cache
+__pycache__/
+*.py[cod]
